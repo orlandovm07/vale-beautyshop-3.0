@@ -1,5 +1,5 @@
 
-const CACHE = 'vale-pwa-4.0.6';
+const CACHE = 'vale-pwa-4.0.7';
 
 const ASSETS = [
   './index.html',
